@@ -180,9 +180,6 @@ export const Navbar = () => {
         <NavbarItem className="hidden lg:block">
           <div className="flex flex-col">{searchInput}</div>
         </NavbarItem>
-        <NavbarItem className="hidden sm:block">
-          {pageConfig.isShowStarButton && starButton}
-        </NavbarItem>
       </NavbarContent>
 
       {/* 移动端 */}
