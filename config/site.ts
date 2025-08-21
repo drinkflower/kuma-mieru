@@ -3,8 +3,8 @@ import { env } from './env';
 import { buildIconProxyUrl } from '@/utils/icon-proxy';
 
 const baseConfig = {
-  name: DEFAULT_SITE_TITLE,
-  description: DEFAULT_SITE_DESCRIPTION,
+  name: '服务监控',
+  description: 'drinkflower的网站服务监控',
   icon: DEFAULT_SITE_ICON,
 } as const;
 
