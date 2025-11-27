@@ -112,7 +112,14 @@ export default function AutoRefresh({ onRefresh, interval = 60000, children }: A
       setTimeout(() => setShowRefreshAnimation(false), 500);
     }
   }, [isRefreshing, onRefresh, interval, t]);
-
+  // 👇👇👇 在这里插入 👇👇👇
+  useEffect(() => {
+    handleRefresh();
+    // 这里留空数组 [] 是为了只在页面加载时执行一次
+    // 加 eslint-disable 是为了防止编辑器提示你要把 handleRefresh 加进依赖导致死循环
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  // 👆👆👆 插入结束 👆👆👆
   const handleTogglePause = useCallback(() => {
     const newPausedState = !isPaused;
     setIsPaused(newPausedState);
